@@ -1,0 +1,5 @@
+# CoRobot client, copied from robot /home/agi/app/share/corobot/
+./third_party/corobot_client_cpp-0.2.2-py3-none-any.whl
+aiohttp>=3.9
+numpy
+pytest

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>G2 Sensor Viewer</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header>
+    <h1>G2 Sensor Viewer</h1>
+    <span id="conn" class="pill off">connecting</span>
+    <dl class="info">
+      <div><dt>Robot</dt><dd id="robot">–</dd></div>
+      <div><dt>Protocol</dt><dd id="proto">–</dd></div>
+      <div><dt>Rate</dt><dd id="rate">–</dd></div>
+      <div><dt>Data age</dt><dd id="age">–</dd></div>
+    </dl>
+  </header>
+
+  <main>
+    <section id="alerts-section">
+      <h2>Errors and faults <span id="fault-count" class="count"></span></h2>
+      <div id="alerts"><p class="muted">No data yet.</p></div>
+    </section>
+
+    <section>
+      <h2>Cameras</h2>
+      <div id="cameras" class="grid cams"></div>
+      <p id="cams-missing" class="muted"></p>
+    </section>
+
+    <section>
+      <h2>Joints</h2>
+      <div id="joints" class="grid cards"></div>
+    </section>
+
+    <section>
+      <h2>Wrench <span class="muted small">frame: base_link</span></h2>
+      <div id="wrench" class="grid cards"></div>
+    </section>
+
+    <section>
+      <h2>Poses</h2>
+      <div class="table-scroll"><table id="poses" class="data"></table></div>
+      <p class="muted small">Orientation shown as roll / pitch / yaw in degrees, from quaternion [x, y, z, w].</p>
+    </section>
+
+    <section>
+      <h2>Base position</h2>
+      <div class="traj-wrap">
+        <canvas id="traj"></canvas>
+        <p id="traj-info" class="muted small"></p>
+      </div>
+    </section>
+
+    <section>
+      <details id="raw-details">
+        <summary><h2>All state fields</h2></summary>
+        <p id="raw-nulls" class="muted small"></p>
+        <div class="table-scroll"><table id="raw" class="data raw"></table></div>
+      </details>
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
