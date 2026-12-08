@@ -8,7 +8,7 @@ import logging
 import threading
 import time
 
-from visualize.encode import image_for_http, sanitize
+from view.encode import image_for_http, sanitize
 
 log = logging.getLogger(__name__)
 

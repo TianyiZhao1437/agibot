@@ -5,7 +5,7 @@ import zlib
 import numpy as np
 import pytest
 
-from visualize.encode import depth_to_png, encode_png_gray, image_for_http, sanitize
+from view.encode import depth_to_png, encode_png_gray, image_for_http, sanitize
 
 
 def _png_dims(png):

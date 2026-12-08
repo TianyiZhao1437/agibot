@@ -1,12 +1,12 @@
-"""Run the sensor viewer: python -m visualize (with src/ on PYTHONPATH)."""
+"""Run the sensor viewer: python -m view (with src/ on PYTHONPATH)."""
 
 import argparse
 import logging
 
 from aiohttp import web
 
-from visualize.server import create_app
-from visualize.source import ObservationSource
+from view.server import create_app
+from view.source import ObservationSource
 
 
 def main():

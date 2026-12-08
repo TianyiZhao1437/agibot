@@ -8,7 +8,7 @@ It only calls `get_observation()` and never sends actions.
 ```bash
 python3.12 -m venv .venv
 .venv/bin/pip install -r requirements.txt
-PYTHONPATH=src .venv/bin/python -m visualize
+PYTHONPATH=src .venv/bin/python -m view
 ```
 
 Open http://127.0.0.1:8080/. Use `--host 0.0.0.0` to allow other machines on the network.

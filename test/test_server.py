@@ -3,8 +3,8 @@ import json
 
 from aiohttp.test_utils import TestClient, TestServer
 
-from visualize.server import create_app
-from visualize.source import ObservationSource
+from view.server import create_app
+from view.source import ObservationSource
 
 
 def run(coro):
